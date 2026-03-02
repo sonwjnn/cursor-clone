@@ -1,0 +1,6 @@
+{
+  "extends": "@fullstack-with-tanstack-start/config/tsconfig.base.json",
+  "compilerOptions": {
+    "strictNullChecks": true
+  }
+}
